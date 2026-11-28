@@ -178,6 +178,7 @@ Happy Coding! 🚀
 | [0371-sum-of-two-integers](https://github.com/2028-divya/LeetCode/tree/master/0371-sum-of-two-integers) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/2028-divya/LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/2028-divya/LeetCode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
+| [1486-xor-operation-in-an-array](https://github.com/2028-divya/LeetCode/tree/master/1486-xor-operation-in-an-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -225,6 +226,7 @@ Happy Coding! 🚀
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/2028-divya/LeetCode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/2028-divya/LeetCode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/2028-divya/LeetCode/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
+| [1486-xor-operation-in-an-array](https://github.com/2028-divya/LeetCode/tree/master/1486-xor-operation-in-an-array) |
 ## Sorting
 |  |
 | ------- |
