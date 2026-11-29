@@ -91,6 +91,7 @@ Happy Coding! 🚀
 | [0832-flipping-an-image](https://github.com/2028-divya/LeetCode/tree/master/0832-flipping-an-image) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/2028-divya/LeetCode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/2028-divya/LeetCode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
+| [1720-decode-xored-array](https://github.com/2028-divya/LeetCode/tree/master/1720-decode-xored-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -227,6 +228,7 @@ Happy Coding! 🚀
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/2028-divya/LeetCode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/2028-divya/LeetCode/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1486-xor-operation-in-an-array](https://github.com/2028-divya/LeetCode/tree/master/1486-xor-operation-in-an-array) |
+| [1720-decode-xored-array](https://github.com/2028-divya/LeetCode/tree/master/1720-decode-xored-array) |
 ## Sorting
 |  |
 | ------- |
