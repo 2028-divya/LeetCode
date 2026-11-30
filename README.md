@@ -92,6 +92,7 @@ Happy Coding! 🚀
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/2028-divya/LeetCode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/2028-divya/LeetCode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1720-decode-xored-array](https://github.com/2028-divya/LeetCode/tree/master/1720-decode-xored-array) |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/2028-divya/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 ## Hash Table
 |  |
 | ------- |
@@ -229,6 +230,7 @@ Happy Coding! 🚀
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/2028-divya/LeetCode/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1486-xor-operation-in-an-array](https://github.com/2028-divya/LeetCode/tree/master/1486-xor-operation-in-an-array) |
 | [1720-decode-xored-array](https://github.com/2028-divya/LeetCode/tree/master/1720-decode-xored-array) |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/2028-divya/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 ## Sorting
 |  |
 | ------- |
@@ -249,6 +251,7 @@ Happy Coding! 🚀
 | [0747-largest-number-at-least-twice-of-others](https://github.com/2028-divya/LeetCode/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0414-third-maximum-number](https://github.com/2028-divya/LeetCode/tree/master/0414-third-maximum-number) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/2028-divya/LeetCode/tree/master/2164-sort-even-and-odd-indices-independently) |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/2028-divya/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -302,6 +305,7 @@ Happy Coding! 🚀
 | [1704-determine-if-string-halves-are-alike](https://github.com/2028-divya/LeetCode/tree/master/1704-determine-if-string-halves-are-alike) |
 | [0383-ransom-note](https://github.com/2028-divya/LeetCode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/2028-divya/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/2028-divya/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 ## Greedy
 |  |
 | ------- |
