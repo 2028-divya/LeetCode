@@ -93,6 +93,7 @@ Happy Coding! 🚀
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/2028-divya/LeetCode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1720-decode-xored-array](https://github.com/2028-divya/LeetCode/tree/master/1720-decode-xored-array) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/2028-divya/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [0137-single-number-ii](https://github.com/2028-divya/LeetCode/tree/master/0137-single-number-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -231,6 +232,7 @@ Happy Coding! 🚀
 | [1486-xor-operation-in-an-array](https://github.com/2028-divya/LeetCode/tree/master/1486-xor-operation-in-an-array) |
 | [1720-decode-xored-array](https://github.com/2028-divya/LeetCode/tree/master/1720-decode-xored-array) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/2028-divya/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [0137-single-number-ii](https://github.com/2028-divya/LeetCode/tree/master/0137-single-number-ii) |
 ## Sorting
 |  |
 | ------- |
