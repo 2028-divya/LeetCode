@@ -94,6 +94,7 @@ Happy Coding! 🚀
 | [1720-decode-xored-array](https://github.com/2028-divya/LeetCode/tree/master/1720-decode-xored-array) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/2028-divya/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [0137-single-number-ii](https://github.com/2028-divya/LeetCode/tree/master/0137-single-number-ii) |
+| [0260-single-number-iii](https://github.com/2028-divya/LeetCode/tree/master/0260-single-number-iii) |
 ## Hash Table
 |  |
 | ------- |
@@ -233,6 +234,7 @@ Happy Coding! 🚀
 | [1720-decode-xored-array](https://github.com/2028-divya/LeetCode/tree/master/1720-decode-xored-array) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/2028-divya/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [0137-single-number-ii](https://github.com/2028-divya/LeetCode/tree/master/0137-single-number-ii) |
+| [0260-single-number-iii](https://github.com/2028-divya/LeetCode/tree/master/0260-single-number-iii) |
 ## Sorting
 |  |
 | ------- |
