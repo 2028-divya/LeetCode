@@ -235,6 +235,7 @@ Happy Coding! 🚀
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/2028-divya/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [0137-single-number-ii](https://github.com/2028-divya/LeetCode/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/2028-divya/LeetCode/tree/master/0260-single-number-iii) |
+| [0201-bitwise-and-of-numbers-range](https://github.com/2028-divya/LeetCode/tree/master/0201-bitwise-and-of-numbers-range) |
 ## Sorting
 |  |
 | ------- |
