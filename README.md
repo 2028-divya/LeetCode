@@ -95,6 +95,7 @@ Happy Coding! 🚀
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/2028-divya/LeetCode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [0137-single-number-ii](https://github.com/2028-divya/LeetCode/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/2028-divya/LeetCode/tree/master/0260-single-number-iii) |
+| [0318-maximum-product-of-word-lengths](https://github.com/2028-divya/LeetCode/tree/master/0318-maximum-product-of-word-lengths) |
 ## Hash Table
 |  |
 | ------- |
@@ -236,6 +237,7 @@ Happy Coding! 🚀
 | [0137-single-number-ii](https://github.com/2028-divya/LeetCode/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/2028-divya/LeetCode/tree/master/0260-single-number-iii) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/2028-divya/LeetCode/tree/master/0201-bitwise-and-of-numbers-range) |
+| [0318-maximum-product-of-word-lengths](https://github.com/2028-divya/LeetCode/tree/master/0318-maximum-product-of-word-lengths) |
 ## Sorting
 |  |
 | ------- |
@@ -359,6 +361,7 @@ Happy Coding! 🚀
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/2028-divya/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/2028-divya/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/2028-divya/LeetCode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
+| [0318-maximum-product-of-word-lengths](https://github.com/2028-divya/LeetCode/tree/master/0318-maximum-product-of-word-lengths) |
 ## Recursion
 |  |
 | ------- |
