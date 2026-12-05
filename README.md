@@ -96,6 +96,7 @@ Happy Coding! 🚀
 | [0137-single-number-ii](https://github.com/2028-divya/LeetCode/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/2028-divya/LeetCode/tree/master/0260-single-number-iii) |
 | [0318-maximum-product-of-word-lengths](https://github.com/2028-divya/LeetCode/tree/master/0318-maximum-product-of-word-lengths) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/2028-divya/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
 ## Hash Table
 |  |
 | ------- |
@@ -238,6 +239,7 @@ Happy Coding! 🚀
 | [0260-single-number-iii](https://github.com/2028-divya/LeetCode/tree/master/0260-single-number-iii) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/2028-divya/LeetCode/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0318-maximum-product-of-word-lengths](https://github.com/2028-divya/LeetCode/tree/master/0318-maximum-product-of-word-lengths) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/2028-divya/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
 ## Sorting
 |  |
 | ------- |
@@ -277,6 +279,7 @@ Happy Coding! 🚀
 | [0005-longest-palindromic-substring](https://github.com/2028-divya/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/2028-divya/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0338-counting-bits](https://github.com/2028-divya/LeetCode/tree/master/0338-counting-bits) |
+| [0898-bitwise-ors-of-subarrays](https://github.com/2028-divya/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
 ## Matrix
 |  |
 | ------- |
