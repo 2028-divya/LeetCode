@@ -185,6 +185,7 @@ Happy Coding! 🚀
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/2028-divya/LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/2028-divya/LeetCode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1486-xor-operation-in-an-array](https://github.com/2028-divya/LeetCode/tree/master/1486-xor-operation-in-an-array) |
+| [0089-gray-code](https://github.com/2028-divya/LeetCode/tree/master/0089-gray-code) |
 ## Binary Search
 |  |
 | ------- |
@@ -240,6 +241,7 @@ Happy Coding! 🚀
 | [0201-bitwise-and-of-numbers-range](https://github.com/2028-divya/LeetCode/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0318-maximum-product-of-word-lengths](https://github.com/2028-divya/LeetCode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/2028-divya/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
+| [0089-gray-code](https://github.com/2028-divya/LeetCode/tree/master/0089-gray-code) |
 ## Sorting
 |  |
 | ------- |
@@ -519,4 +521,5 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/2028-divya/LeetCode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
+| [0089-gray-code](https://github.com/2028-divya/LeetCode/tree/master/0089-gray-code) |
 <!---LeetCode Topics End-->
