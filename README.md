@@ -186,6 +186,7 @@ Happy Coding! 🚀
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/2028-divya/LeetCode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1486-xor-operation-in-an-array](https://github.com/2028-divya/LeetCode/tree/master/1486-xor-operation-in-an-array) |
 | [0089-gray-code](https://github.com/2028-divya/LeetCode/tree/master/0089-gray-code) |
+| [0029-divide-two-integers](https://github.com/2028-divya/LeetCode/tree/master/0029-divide-two-integers) |
 ## Binary Search
 |  |
 | ------- |
@@ -242,6 +243,7 @@ Happy Coding! 🚀
 | [0318-maximum-product-of-word-lengths](https://github.com/2028-divya/LeetCode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/2028-divya/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0089-gray-code](https://github.com/2028-divya/LeetCode/tree/master/0089-gray-code) |
+| [0029-divide-two-integers](https://github.com/2028-divya/LeetCode/tree/master/0029-divide-two-integers) |
 ## Sorting
 |  |
 | ------- |
