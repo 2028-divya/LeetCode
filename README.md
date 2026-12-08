@@ -187,6 +187,7 @@ Happy Coding! 🚀
 | [1486-xor-operation-in-an-array](https://github.com/2028-divya/LeetCode/tree/master/1486-xor-operation-in-an-array) |
 | [0089-gray-code](https://github.com/2028-divya/LeetCode/tree/master/0089-gray-code) |
 | [0029-divide-two-integers](https://github.com/2028-divya/LeetCode/tree/master/0029-divide-two-integers) |
+| [0050-powx-n](https://github.com/2028-divya/LeetCode/tree/master/0050-powx-n) |
 ## Binary Search
 |  |
 | ------- |
@@ -383,6 +384,7 @@ Happy Coding! 🚀
 | [0025-reverse-nodes-in-k-group](https://github.com/2028-divya/LeetCode/tree/master/0025-reverse-nodes-in-k-group) |
 | [2487-remove-nodes-from-linked-list](https://github.com/2028-divya/LeetCode/tree/master/2487-remove-nodes-from-linked-list) |
 | [0342-power-of-four](https://github.com/2028-divya/LeetCode/tree/master/0342-power-of-four) |
+| [0050-powx-n](https://github.com/2028-divya/LeetCode/tree/master/0050-powx-n) |
 ## Memoization
 |  |
 | ------- |
