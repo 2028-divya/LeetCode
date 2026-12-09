@@ -97,6 +97,7 @@ Happy Coding! 🚀
 | [0260-single-number-iii](https://github.com/2028-divya/LeetCode/tree/master/0260-single-number-iii) |
 | [0318-maximum-product-of-word-lengths](https://github.com/2028-divya/LeetCode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/2028-divya/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
+| [0287-find-the-duplicate-number](https://github.com/2028-divya/LeetCode/tree/master/0287-find-the-duplicate-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -159,6 +160,7 @@ Happy Coding! 🚀
 | [0557-reverse-words-in-a-string-iii](https://github.com/2028-divya/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/2028-divya/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0832-flipping-an-image](https://github.com/2028-divya/LeetCode/tree/master/0832-flipping-an-image) |
+| [0287-find-the-duplicate-number](https://github.com/2028-divya/LeetCode/tree/master/0287-find-the-duplicate-number) |
 ## Math
 |  |
 | ------- |
@@ -212,6 +214,7 @@ Happy Coding! 🚀
 | [2089-find-target-indices-after-sorting-array](https://github.com/2028-divya/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/2028-divya/LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/2028-divya/LeetCode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [0287-find-the-duplicate-number](https://github.com/2028-divya/LeetCode/tree/master/0287-find-the-duplicate-number) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -245,6 +248,7 @@ Happy Coding! 🚀
 | [0898-bitwise-ors-of-subarrays](https://github.com/2028-divya/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0089-gray-code](https://github.com/2028-divya/LeetCode/tree/master/0089-gray-code) |
 | [0029-divide-two-integers](https://github.com/2028-divya/LeetCode/tree/master/0029-divide-two-integers) |
+| [0287-find-the-duplicate-number](https://github.com/2028-divya/LeetCode/tree/master/0287-find-the-duplicate-number) |
 ## Sorting
 |  |
 | ------- |
@@ -426,6 +430,7 @@ Happy Coding! 🚀
 | ------- |
 | [0141-linked-list-cycle](https://github.com/2028-divya/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/2028-divya/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0287-find-the-duplicate-number](https://github.com/2028-divya/LeetCode/tree/master/0287-find-the-duplicate-number) |
 ## Stack
 |  |
 | ------- |
@@ -526,4 +531,8 @@ Happy Coding! 🚀
 | ------- |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/2028-divya/LeetCode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [0089-gray-code](https://github.com/2028-divya/LeetCode/tree/master/0089-gray-code) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/2028-divya/LeetCode/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
