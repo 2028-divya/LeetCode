@@ -98,6 +98,7 @@ Happy Coding! 🚀
 | [0318-maximum-product-of-word-lengths](https://github.com/2028-divya/LeetCode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/2028-divya/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0287-find-the-duplicate-number](https://github.com/2028-divya/LeetCode/tree/master/0287-find-the-duplicate-number) |
+| [0477-total-hamming-distance](https://github.com/2028-divya/LeetCode/tree/master/0477-total-hamming-distance) |
 ## Hash Table
 |  |
 | ------- |
@@ -190,6 +191,7 @@ Happy Coding! 🚀
 | [0089-gray-code](https://github.com/2028-divya/LeetCode/tree/master/0089-gray-code) |
 | [0029-divide-two-integers](https://github.com/2028-divya/LeetCode/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/2028-divya/LeetCode/tree/master/0050-powx-n) |
+| [0477-total-hamming-distance](https://github.com/2028-divya/LeetCode/tree/master/0477-total-hamming-distance) |
 ## Binary Search
 |  |
 | ------- |
@@ -249,6 +251,7 @@ Happy Coding! 🚀
 | [0089-gray-code](https://github.com/2028-divya/LeetCode/tree/master/0089-gray-code) |
 | [0029-divide-two-integers](https://github.com/2028-divya/LeetCode/tree/master/0029-divide-two-integers) |
 | [0287-find-the-duplicate-number](https://github.com/2028-divya/LeetCode/tree/master/0287-find-the-duplicate-number) |
+| [0477-total-hamming-distance](https://github.com/2028-divya/LeetCode/tree/master/0477-total-hamming-distance) |
 ## Sorting
 |  |
 | ------- |
