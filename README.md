@@ -123,6 +123,7 @@ Happy Coding! 🚀
 | [0771-jewels-and-stones](https://github.com/2028-divya/LeetCode/tree/master/0771-jewels-and-stones) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/2028-divya/LeetCode/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/2028-divya/LeetCode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
+| [1915-number-of-wonderful-substrings](https://github.com/2028-divya/LeetCode/tree/master/1915-number-of-wonderful-substrings) |
 ## Two Pointers
 |  |
 | ------- |
@@ -252,6 +253,7 @@ Happy Coding! 🚀
 | [0029-divide-two-integers](https://github.com/2028-divya/LeetCode/tree/master/0029-divide-two-integers) |
 | [0287-find-the-duplicate-number](https://github.com/2028-divya/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0477-total-hamming-distance](https://github.com/2028-divya/LeetCode/tree/master/0477-total-hamming-distance) |
+| [1915-number-of-wonderful-substrings](https://github.com/2028-divya/LeetCode/tree/master/1915-number-of-wonderful-substrings) |
 ## Sorting
 |  |
 | ------- |
@@ -340,6 +342,7 @@ Happy Coding! 🚀
 | [0410-split-array-largest-sum](https://github.com/2028-divya/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/2028-divya/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/2028-divya/LeetCode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
+| [1915-number-of-wonderful-substrings](https://github.com/2028-divya/LeetCode/tree/master/1915-number-of-wonderful-substrings) |
 ## String
 |  |
 | ------- |
@@ -377,6 +380,7 @@ Happy Coding! 🚀
 | [0405-convert-a-number-to-hexadecimal](https://github.com/2028-divya/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/2028-divya/LeetCode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [0318-maximum-product-of-word-lengths](https://github.com/2028-divya/LeetCode/tree/master/0318-maximum-product-of-word-lengths) |
+| [1915-number-of-wonderful-substrings](https://github.com/2028-divya/LeetCode/tree/master/1915-number-of-wonderful-substrings) |
 ## Recursion
 |  |
 | ------- |
