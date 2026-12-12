@@ -318,6 +318,7 @@ Happy Coding! 🚀
 | [0415-add-strings](https://github.com/2028-divya/LeetCode/tree/master/0415-add-strings) |
 | [0067-add-binary](https://github.com/2028-divya/LeetCode/tree/master/0067-add-binary) |
 | [0832-flipping-an-image](https://github.com/2028-divya/LeetCode/tree/master/0832-flipping-an-image) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/2028-divya/LeetCode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 ## Interactive
 |  |
 | ------- |
@@ -381,6 +382,7 @@ Happy Coding! 🚀
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/2028-divya/LeetCode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [0318-maximum-product-of-word-lengths](https://github.com/2028-divya/LeetCode/tree/master/0318-maximum-product-of-word-lengths) |
 | [1915-number-of-wonderful-substrings](https://github.com/2028-divya/LeetCode/tree/master/1915-number-of-wonderful-substrings) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/2028-divya/LeetCode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 ## Recursion
 |  |
 | ------- |
@@ -396,6 +398,7 @@ Happy Coding! 🚀
 | [2487-remove-nodes-from-linked-list](https://github.com/2028-divya/LeetCode/tree/master/2487-remove-nodes-from-linked-list) |
 | [0342-power-of-four](https://github.com/2028-divya/LeetCode/tree/master/0342-power-of-four) |
 | [0050-powx-n](https://github.com/2028-divya/LeetCode/tree/master/0050-powx-n) |
+| [1545-find-kth-bit-in-nth-binary-string](https://github.com/2028-divya/LeetCode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 ## Memoization
 |  |
 | ------- |
