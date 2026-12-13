@@ -99,6 +99,7 @@ Happy Coding! 🚀
 | [0898-bitwise-ors-of-subarrays](https://github.com/2028-divya/LeetCode/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0287-find-the-duplicate-number](https://github.com/2028-divya/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0477-total-hamming-distance](https://github.com/2028-divya/LeetCode/tree/master/0477-total-hamming-distance) |
+| [1734-decode-xored-permutation](https://github.com/2028-divya/LeetCode/tree/master/1734-decode-xored-permutation) |
 ## Hash Table
 |  |
 | ------- |
@@ -254,6 +255,7 @@ Happy Coding! 🚀
 | [0287-find-the-duplicate-number](https://github.com/2028-divya/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0477-total-hamming-distance](https://github.com/2028-divya/LeetCode/tree/master/0477-total-hamming-distance) |
 | [1915-number-of-wonderful-substrings](https://github.com/2028-divya/LeetCode/tree/master/1915-number-of-wonderful-substrings) |
+| [1734-decode-xored-permutation](https://github.com/2028-divya/LeetCode/tree/master/1734-decode-xored-permutation) |
 ## Sorting
 |  |
 | ------- |
