@@ -100,6 +100,7 @@ Happy Coding! 🚀
 | [0287-find-the-duplicate-number](https://github.com/2028-divya/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0477-total-hamming-distance](https://github.com/2028-divya/LeetCode/tree/master/0477-total-hamming-distance) |
 | [1734-decode-xored-permutation](https://github.com/2028-divya/LeetCode/tree/master/1734-decode-xored-permutation) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/2028-divya/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Hash Table
 |  |
 | ------- |
@@ -194,6 +195,7 @@ Happy Coding! 🚀
 | [0029-divide-two-integers](https://github.com/2028-divya/LeetCode/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/2028-divya/LeetCode/tree/master/0050-powx-n) |
 | [0477-total-hamming-distance](https://github.com/2028-divya/LeetCode/tree/master/0477-total-hamming-distance) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/2028-divya/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Binary Search
 |  |
 | ------- |
@@ -256,6 +258,7 @@ Happy Coding! 🚀
 | [0477-total-hamming-distance](https://github.com/2028-divya/LeetCode/tree/master/0477-total-hamming-distance) |
 | [1915-number-of-wonderful-substrings](https://github.com/2028-divya/LeetCode/tree/master/1915-number-of-wonderful-substrings) |
 | [1734-decode-xored-permutation](https://github.com/2028-divya/LeetCode/tree/master/1734-decode-xored-permutation) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/2028-divya/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Sorting
 |  |
 | ------- |
@@ -543,8 +546,17 @@ Happy Coding! 🚀
 | ------- |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/2028-divya/LeetCode/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [0089-gray-code](https://github.com/2028-divya/LeetCode/tree/master/0089-gray-code) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/2028-divya/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Pigeonhole Principle
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/2028-divya/LeetCode/tree/master/0287-find-the-duplicate-number) |
+## Combinatorics
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/2028-divya/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Enumeration
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/2028-divya/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 <!---LeetCode Topics End-->
