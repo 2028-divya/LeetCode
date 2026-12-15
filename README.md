@@ -101,6 +101,7 @@ Happy Coding! 🚀
 | [0477-total-hamming-distance](https://github.com/2028-divya/LeetCode/tree/master/0477-total-hamming-distance) |
 | [1734-decode-xored-permutation](https://github.com/2028-divya/LeetCode/tree/master/1734-decode-xored-permutation) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/2028-divya/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [1310-xor-queries-of-a-subarray](https://github.com/2028-divya/LeetCode/tree/master/1310-xor-queries-of-a-subarray) |
 ## Hash Table
 |  |
 | ------- |
@@ -259,6 +260,7 @@ Happy Coding! 🚀
 | [1915-number-of-wonderful-substrings](https://github.com/2028-divya/LeetCode/tree/master/1915-number-of-wonderful-substrings) |
 | [1734-decode-xored-permutation](https://github.com/2028-divya/LeetCode/tree/master/1734-decode-xored-permutation) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/2028-divya/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [1310-xor-queries-of-a-subarray](https://github.com/2028-divya/LeetCode/tree/master/1310-xor-queries-of-a-subarray) |
 ## Sorting
 |  |
 | ------- |
@@ -349,6 +351,7 @@ Happy Coding! 🚀
 | [1480-running-sum-of-1d-array](https://github.com/2028-divya/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/2028-divya/LeetCode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1915-number-of-wonderful-substrings](https://github.com/2028-divya/LeetCode/tree/master/1915-number-of-wonderful-substrings) |
+| [1310-xor-queries-of-a-subarray](https://github.com/2028-divya/LeetCode/tree/master/1310-xor-queries-of-a-subarray) |
 ## String
 |  |
 | ------- |
