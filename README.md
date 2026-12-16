@@ -102,6 +102,7 @@ Happy Coding! 🚀
 | [1734-decode-xored-permutation](https://github.com/2028-divya/LeetCode/tree/master/1734-decode-xored-permutation) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/2028-divya/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1310-xor-queries-of-a-subarray](https://github.com/2028-divya/LeetCode/tree/master/1310-xor-queries-of-a-subarray) |
+| [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/2028-divya/LeetCode/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
 ## Hash Table
 |  |
 | ------- |
@@ -261,6 +262,7 @@ Happy Coding! 🚀
 | [1734-decode-xored-permutation](https://github.com/2028-divya/LeetCode/tree/master/1734-decode-xored-permutation) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/2028-divya/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1310-xor-queries-of-a-subarray](https://github.com/2028-divya/LeetCode/tree/master/1310-xor-queries-of-a-subarray) |
+| [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/2028-divya/LeetCode/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
 ## Sorting
 |  |
 | ------- |
