@@ -103,6 +103,7 @@ Happy Coding! 🚀
 | [1863-sum-of-all-subset-xor-totals](https://github.com/2028-divya/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1310-xor-queries-of-a-subarray](https://github.com/2028-divya/LeetCode/tree/master/1310-xor-queries-of-a-subarray) |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/2028-divya/LeetCode/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/2028-divya/LeetCode/tree/master/2425-bitwise-xor-of-all-pairings) |
 ## Hash Table
 |  |
 | ------- |
@@ -263,6 +264,7 @@ Happy Coding! 🚀
 | [1863-sum-of-all-subset-xor-totals](https://github.com/2028-divya/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1310-xor-queries-of-a-subarray](https://github.com/2028-divya/LeetCode/tree/master/1310-xor-queries-of-a-subarray) |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/2028-divya/LeetCode/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/2028-divya/LeetCode/tree/master/2425-bitwise-xor-of-all-pairings) |
 ## Sorting
 |  |
 | ------- |
@@ -564,4 +566,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/2028-divya/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Brainteaser
+|  |
+| ------- |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/2028-divya/LeetCode/tree/master/2425-bitwise-xor-of-all-pairings) |
 <!---LeetCode Topics End-->
