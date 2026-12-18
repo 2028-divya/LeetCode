@@ -104,6 +104,7 @@ Happy Coding! 🚀
 | [1310-xor-queries-of-a-subarray](https://github.com/2028-divya/LeetCode/tree/master/1310-xor-queries-of-a-subarray) |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/2028-divya/LeetCode/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
 | [2425-bitwise-xor-of-all-pairings](https://github.com/2028-divya/LeetCode/tree/master/2425-bitwise-xor-of-all-pairings) |
+| [2683-neighboring-bitwise-xor](https://github.com/2028-divya/LeetCode/tree/master/2683-neighboring-bitwise-xor) |
 ## Hash Table
 |  |
 | ------- |
@@ -265,6 +266,7 @@ Happy Coding! 🚀
 | [1310-xor-queries-of-a-subarray](https://github.com/2028-divya/LeetCode/tree/master/1310-xor-queries-of-a-subarray) |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/2028-divya/LeetCode/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
 | [2425-bitwise-xor-of-all-pairings](https://github.com/2028-divya/LeetCode/tree/master/2425-bitwise-xor-of-all-pairings) |
+| [2683-neighboring-bitwise-xor](https://github.com/2028-divya/LeetCode/tree/master/2683-neighboring-bitwise-xor) |
 ## Sorting
 |  |
 | ------- |
