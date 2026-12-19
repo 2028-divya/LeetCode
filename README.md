@@ -267,6 +267,7 @@ Happy Coding! 🚀
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/2028-divya/LeetCode/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
 | [2425-bitwise-xor-of-all-pairings](https://github.com/2028-divya/LeetCode/tree/master/2425-bitwise-xor-of-all-pairings) |
 | [2683-neighboring-bitwise-xor](https://github.com/2028-divya/LeetCode/tree/master/2683-neighboring-bitwise-xor) |
+| [2595-number-of-even-and-odd-bits](https://github.com/2028-divya/LeetCode/tree/master/2595-number-of-even-and-odd-bits) |
 ## Sorting
 |  |
 | ------- |
