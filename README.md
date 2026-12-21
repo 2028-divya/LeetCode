@@ -106,6 +106,7 @@ Happy Coding! 🚀
 | [2425-bitwise-xor-of-all-pairings](https://github.com/2028-divya/LeetCode/tree/master/2425-bitwise-xor-of-all-pairings) |
 | [2683-neighboring-bitwise-xor](https://github.com/2028-divya/LeetCode/tree/master/2683-neighboring-bitwise-xor) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/2028-divya/LeetCode/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
+| [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/2028-divya/LeetCode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 ## Hash Table
 |  |
 | ------- |
@@ -270,6 +271,7 @@ Happy Coding! 🚀
 | [2683-neighboring-bitwise-xor](https://github.com/2028-divya/LeetCode/tree/master/2683-neighboring-bitwise-xor) |
 | [2595-number-of-even-and-odd-bits](https://github.com/2028-divya/LeetCode/tree/master/2595-number-of-even-and-odd-bits) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/2028-divya/LeetCode/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
+| [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/2028-divya/LeetCode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 ## Sorting
 |  |
 | ------- |
