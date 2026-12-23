@@ -108,6 +108,7 @@ Happy Coding! 🚀
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/2028-divya/LeetCode/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/2028-divya/LeetCode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [2917-find-the-k-or-of-an-array](https://github.com/2028-divya/LeetCode/tree/master/2917-find-the-k-or-of-an-array) |
+| [2932-maximum-strong-pair-xor-i](https://github.com/2028-divya/LeetCode/tree/master/2932-maximum-strong-pair-xor-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -133,6 +134,7 @@ Happy Coding! 🚀
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/2028-divya/LeetCode/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/2028-divya/LeetCode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1915-number-of-wonderful-substrings](https://github.com/2028-divya/LeetCode/tree/master/1915-number-of-wonderful-substrings) |
+| [2932-maximum-strong-pair-xor-i](https://github.com/2028-divya/LeetCode/tree/master/2932-maximum-strong-pair-xor-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -274,6 +276,7 @@ Happy Coding! 🚀
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/2028-divya/LeetCode/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/2028-divya/LeetCode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [2917-find-the-k-or-of-an-array](https://github.com/2028-divya/LeetCode/tree/master/2917-find-the-k-or-of-an-array) |
+| [2932-maximum-strong-pair-xor-i](https://github.com/2028-divya/LeetCode/tree/master/2932-maximum-strong-pair-xor-i) |
 ## Sorting
 |  |
 | ------- |
@@ -517,6 +520,7 @@ Happy Coding! 🚀
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/2028-divya/LeetCode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/2028-divya/LeetCode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1052-grumpy-bookstore-owner](https://github.com/2028-divya/LeetCode/tree/master/1052-grumpy-bookstore-owner) |
+| [2932-maximum-strong-pair-xor-i](https://github.com/2028-divya/LeetCode/tree/master/2932-maximum-strong-pair-xor-i) |
 ## Quicksort
 |  |
 | ------- |
@@ -557,6 +561,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/2028-divya/LeetCode/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [2932-maximum-strong-pair-xor-i](https://github.com/2028-divya/LeetCode/tree/master/2932-maximum-strong-pair-xor-i) |
 ## Backtracking
 |  |
 | ------- |
