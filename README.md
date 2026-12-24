@@ -109,6 +109,7 @@ Happy Coding! 🚀
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/2028-divya/LeetCode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [2917-find-the-k-or-of-an-array](https://github.com/2028-divya/LeetCode/tree/master/2917-find-the-k-or-of-an-array) |
 | [2932-maximum-strong-pair-xor-i](https://github.com/2028-divya/LeetCode/tree/master/2932-maximum-strong-pair-xor-i) |
+| [2680-maximum-or](https://github.com/2028-divya/LeetCode/tree/master/2680-maximum-or) |
 ## Hash Table
 |  |
 | ------- |
@@ -277,6 +278,7 @@ Happy Coding! 🚀
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/2028-divya/LeetCode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [2917-find-the-k-or-of-an-array](https://github.com/2028-divya/LeetCode/tree/master/2917-find-the-k-or-of-an-array) |
 | [2932-maximum-strong-pair-xor-i](https://github.com/2028-divya/LeetCode/tree/master/2932-maximum-strong-pair-xor-i) |
+| [2680-maximum-or](https://github.com/2028-divya/LeetCode/tree/master/2680-maximum-or) |
 ## Sorting
 |  |
 | ------- |
@@ -360,6 +362,7 @@ Happy Coding! 🚀
 | [0410-split-array-largest-sum](https://github.com/2028-divya/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0680-valid-palindrome-ii](https://github.com/2028-divya/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0011-container-with-most-water](https://github.com/2028-divya/LeetCode/tree/master/0011-container-with-most-water) |
+| [2680-maximum-or](https://github.com/2028-divya/LeetCode/tree/master/2680-maximum-or) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -368,6 +371,7 @@ Happy Coding! 🚀
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/2028-divya/LeetCode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1915-number-of-wonderful-substrings](https://github.com/2028-divya/LeetCode/tree/master/1915-number-of-wonderful-substrings) |
 | [1310-xor-queries-of-a-subarray](https://github.com/2028-divya/LeetCode/tree/master/1310-xor-queries-of-a-subarray) |
+| [2680-maximum-or](https://github.com/2028-divya/LeetCode/tree/master/2680-maximum-or) |
 ## String
 |  |
 | ------- |
