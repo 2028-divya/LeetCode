@@ -110,6 +110,7 @@ Happy Coding! 🚀
 | [2917-find-the-k-or-of-an-array](https://github.com/2028-divya/LeetCode/tree/master/2917-find-the-k-or-of-an-array) |
 | [2932-maximum-strong-pair-xor-i](https://github.com/2028-divya/LeetCode/tree/master/2932-maximum-strong-pair-xor-i) |
 | [2680-maximum-or](https://github.com/2028-divya/LeetCode/tree/master/2680-maximum-or) |
+| [2317-maximum-xor-after-operations](https://github.com/2028-divya/LeetCode/tree/master/2317-maximum-xor-after-operations) |
 ## Hash Table
 |  |
 | ------- |
@@ -206,6 +207,7 @@ Happy Coding! 🚀
 | [0050-powx-n](https://github.com/2028-divya/LeetCode/tree/master/0050-powx-n) |
 | [0477-total-hamming-distance](https://github.com/2028-divya/LeetCode/tree/master/0477-total-hamming-distance) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/2028-divya/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [2317-maximum-xor-after-operations](https://github.com/2028-divya/LeetCode/tree/master/2317-maximum-xor-after-operations) |
 ## Binary Search
 |  |
 | ------- |
@@ -279,6 +281,7 @@ Happy Coding! 🚀
 | [2917-find-the-k-or-of-an-array](https://github.com/2028-divya/LeetCode/tree/master/2917-find-the-k-or-of-an-array) |
 | [2932-maximum-strong-pair-xor-i](https://github.com/2028-divya/LeetCode/tree/master/2932-maximum-strong-pair-xor-i) |
 | [2680-maximum-or](https://github.com/2028-divya/LeetCode/tree/master/2680-maximum-or) |
+| [2317-maximum-xor-after-operations](https://github.com/2028-divya/LeetCode/tree/master/2317-maximum-xor-after-operations) |
 ## Sorting
 |  |
 | ------- |
