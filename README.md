@@ -285,6 +285,7 @@ Happy Coding! 🚀
 | [2680-maximum-or](https://github.com/2028-divya/LeetCode/tree/master/2680-maximum-or) |
 | [2317-maximum-xor-after-operations](https://github.com/2028-divya/LeetCode/tree/master/2317-maximum-xor-after-operations) |
 | [2527-find-xor-beauty-of-array](https://github.com/2028-divya/LeetCode/tree/master/2527-find-xor-beauty-of-array) |
+| [2546-apply-bitwise-operations-to-make-strings-equal](https://github.com/2028-divya/LeetCode/tree/master/2546-apply-bitwise-operations-to-make-strings-equal) |
 ## Sorting
 |  |
 | ------- |
@@ -417,6 +418,7 @@ Happy Coding! 🚀
 | [0318-maximum-product-of-word-lengths](https://github.com/2028-divya/LeetCode/tree/master/0318-maximum-product-of-word-lengths) |
 | [1915-number-of-wonderful-substrings](https://github.com/2028-divya/LeetCode/tree/master/1915-number-of-wonderful-substrings) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/2028-divya/LeetCode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
+| [2546-apply-bitwise-operations-to-make-strings-equal](https://github.com/2028-divya/LeetCode/tree/master/2546-apply-bitwise-operations-to-make-strings-equal) |
 ## Recursion
 |  |
 | ------- |
