@@ -286,6 +286,7 @@ Happy Coding! 🚀
 | [2317-maximum-xor-after-operations](https://github.com/2028-divya/LeetCode/tree/master/2317-maximum-xor-after-operations) |
 | [2527-find-xor-beauty-of-array](https://github.com/2028-divya/LeetCode/tree/master/2527-find-xor-beauty-of-array) |
 | [2546-apply-bitwise-operations-to-make-strings-equal](https://github.com/2028-divya/LeetCode/tree/master/2546-apply-bitwise-operations-to-make-strings-equal) |
+| [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/2028-divya/LeetCode/tree/master/3226-number-of-bit-changes-to-make-two-integers-equal) |
 ## Sorting
 |  |
 | ------- |
