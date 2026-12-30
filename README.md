@@ -287,6 +287,7 @@ Happy Coding! 🚀
 | [2527-find-xor-beauty-of-array](https://github.com/2028-divya/LeetCode/tree/master/2527-find-xor-beauty-of-array) |
 | [2546-apply-bitwise-operations-to-make-strings-equal](https://github.com/2028-divya/LeetCode/tree/master/2546-apply-bitwise-operations-to-make-strings-equal) |
 | [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/2028-divya/LeetCode/tree/master/3226-number-of-bit-changes-to-make-two-integers-equal) |
+| [2429-minimize-xor](https://github.com/2028-divya/LeetCode/tree/master/2429-minimize-xor) |
 ## Sorting
 |  |
 | ------- |
@@ -371,6 +372,7 @@ Happy Coding! 🚀
 | [0680-valid-palindrome-ii](https://github.com/2028-divya/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0011-container-with-most-water](https://github.com/2028-divya/LeetCode/tree/master/0011-container-with-most-water) |
 | [2680-maximum-or](https://github.com/2028-divya/LeetCode/tree/master/2680-maximum-or) |
+| [2429-minimize-xor](https://github.com/2028-divya/LeetCode/tree/master/2429-minimize-xor) |
 ## Prefix Sum
 |  |
 | ------- |
