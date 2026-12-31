@@ -112,6 +112,7 @@ Happy Coding! 🚀
 | [2680-maximum-or](https://github.com/2028-divya/LeetCode/tree/master/2680-maximum-or) |
 | [2317-maximum-xor-after-operations](https://github.com/2028-divya/LeetCode/tree/master/2317-maximum-xor-after-operations) |
 | [2527-find-xor-beauty-of-array](https://github.com/2028-divya/LeetCode/tree/master/2527-find-xor-beauty-of-array) |
+| [3309-maximum-possible-number-by-binary-concatenation](https://github.com/2028-divya/LeetCode/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 ## Hash Table
 |  |
 | ------- |
@@ -288,6 +289,7 @@ Happy Coding! 🚀
 | [2546-apply-bitwise-operations-to-make-strings-equal](https://github.com/2028-divya/LeetCode/tree/master/2546-apply-bitwise-operations-to-make-strings-equal) |
 | [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/2028-divya/LeetCode/tree/master/3226-number-of-bit-changes-to-make-two-integers-equal) |
 | [2429-minimize-xor](https://github.com/2028-divya/LeetCode/tree/master/2429-minimize-xor) |
+| [3309-maximum-possible-number-by-binary-concatenation](https://github.com/2028-divya/LeetCode/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 ## Sorting
 |  |
 | ------- |
@@ -595,6 +597,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/2028-divya/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [3309-maximum-possible-number-by-binary-concatenation](https://github.com/2028-divya/LeetCode/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 ## Brainteaser
 |  |
 | ------- |
