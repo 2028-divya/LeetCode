@@ -211,6 +211,7 @@ Happy Coding! 🚀
 | [1863-sum-of-all-subset-xor-totals](https://github.com/2028-divya/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2317-maximum-xor-after-operations](https://github.com/2028-divya/LeetCode/tree/master/2317-maximum-xor-after-operations) |
 | [2527-find-xor-beauty-of-array](https://github.com/2028-divya/LeetCode/tree/master/2527-find-xor-beauty-of-array) |
+| [2939-maximum-xor-product](https://github.com/2028-divya/LeetCode/tree/master/2939-maximum-xor-product) |
 ## Binary Search
 |  |
 | ------- |
@@ -290,6 +291,7 @@ Happy Coding! 🚀
 | [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/2028-divya/LeetCode/tree/master/3226-number-of-bit-changes-to-make-two-integers-equal) |
 | [2429-minimize-xor](https://github.com/2028-divya/LeetCode/tree/master/2429-minimize-xor) |
 | [3309-maximum-possible-number-by-binary-concatenation](https://github.com/2028-divya/LeetCode/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
+| [2939-maximum-xor-product](https://github.com/2028-divya/LeetCode/tree/master/2939-maximum-xor-product) |
 ## Sorting
 |  |
 | ------- |
@@ -375,6 +377,7 @@ Happy Coding! 🚀
 | [0011-container-with-most-water](https://github.com/2028-divya/LeetCode/tree/master/0011-container-with-most-water) |
 | [2680-maximum-or](https://github.com/2028-divya/LeetCode/tree/master/2680-maximum-or) |
 | [2429-minimize-xor](https://github.com/2028-divya/LeetCode/tree/master/2429-minimize-xor) |
+| [2939-maximum-xor-product](https://github.com/2028-divya/LeetCode/tree/master/2939-maximum-xor-product) |
 ## Prefix Sum
 |  |
 | ------- |
