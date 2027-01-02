@@ -113,6 +113,7 @@ Happy Coding! 🚀
 | [2317-maximum-xor-after-operations](https://github.com/2028-divya/LeetCode/tree/master/2317-maximum-xor-after-operations) |
 | [2527-find-xor-beauty-of-array](https://github.com/2028-divya/LeetCode/tree/master/2527-find-xor-beauty-of-array) |
 | [3309-maximum-possible-number-by-binary-concatenation](https://github.com/2028-divya/LeetCode/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/2028-divya/LeetCode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Hash Table
 |  |
 | ------- |
@@ -139,6 +140,7 @@ Happy Coding! 🚀
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/2028-divya/LeetCode/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1915-number-of-wonderful-substrings](https://github.com/2028-divya/LeetCode/tree/master/1915-number-of-wonderful-substrings) |
 | [2932-maximum-strong-pair-xor-i](https://github.com/2028-divya/LeetCode/tree/master/2932-maximum-strong-pair-xor-i) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/2028-divya/LeetCode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Two Pointers
 |  |
 | ------- |
@@ -292,6 +294,7 @@ Happy Coding! 🚀
 | [2429-minimize-xor](https://github.com/2028-divya/LeetCode/tree/master/2429-minimize-xor) |
 | [3309-maximum-possible-number-by-binary-concatenation](https://github.com/2028-divya/LeetCode/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 | [2939-maximum-xor-product](https://github.com/2028-divya/LeetCode/tree/master/2939-maximum-xor-product) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/2028-divya/LeetCode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Sorting
 |  |
 | ------- |
